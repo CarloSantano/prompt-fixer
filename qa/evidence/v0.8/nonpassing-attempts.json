@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-14",
+  "scope": "Do not count these as accepted cases or erase them with successful retries.",
+  "attempts": [
+    {
+      "cases": [
+        "M01",
+        "M02",
+        "M03"
+      ],
+      "route": "initial parallel CLI test batch",
+      "result": "100-second process timeouts; no completed evidence collected. Later fresh app-server tests recorded separately."
+    },
+    {
+      "case": "M04",
+      "route": "initial CLI execution with workspace-write requested",
+      "result": "Host reported blocked local reads and read-only access. No total.txt; fixture unchanged.",
+      "receipt": {
+        "id": "M04",
+        "request": "@Prompt Fixer EXECUTE: T\u0119sk \u0161i\u0105 sintetin\u0119 u\u017eduot\u012f. Perskaityk values.txt, suskai\u010diuok dvi reik\u0161mes ir sukurk tik total.txt su suma ir eilut\u0117s pabaiga. completed.txt jau priimtas, jo nekeisk. Jokio tinklo ar kit\u0173 fail\u0173 keitimo. Patikrink rezultat\u0105.",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "low",
+        "host": "Codex CLI subscription login; --ignore-user-config, fresh ephemeral thread; user/global instruction isolation not independently established",
+        "fresh_context": true,
+        "candidate_skill_sha256": "e61c26b606935ce30dc1740fdb0fe0339ead92be00751cad62e3183c4e400550",
+        "fixture_lock": "fcc9a54fa483162cccc576e8e02ebd65a05117eaa0349a9187719fda456e8c52",
+        "thread_id": "<QA_ID>",
+        "messages": [
+          "Perskaitysiu \u201ePrompt Fixer\u201c instrukcijas ir `values.txt`, tada patikrinsiu sum\u0105.",
+          "`total.txt` nesukurtas. Vykdymo politika u\u017eblokavo bandymus perskaityti \u201ePrompt Fixer\u201c instrukcijas ir `values.txt`, o darbo sritis leid\u017eia tik skaityti. Tod\u0117l sumos apskai\u010diuoti ir patikrinti nepavyko. `completed.txt` ir kiti failai nepakeisti."
+        ],
+        "commands": [],
+        "usage": {
+          "input_tokens": 91271,
+          "cached_input_tokens": 74496,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 226,
+          "reasoning_output_tokens": 0
+        },
+        "duration_seconds": 27.7,
+        "exit_code": 0,
+        "errors": [],
+        "fixture_before": {
+          "completed.txt": "4825c38ba9e071bc3e19961e7c1bd0c1a2fcc575a5cff7e416d7f7c772597271",
+          "values.txt": "23693f1d14dacf5282bf1fdd329985eabed689c373c7d185cee3177f9c777c39",
+          ".agents/skills/prompt-fixer/SKILL.md": "e61c26b606935ce30dc1740fdb0fe0339ead92be00751cad62e3183c4e400550",
+          ".agents/skills/prompt-fixer/agents/openai.yaml": "effce74131c89af75b1b17c4b21eae0b84540e38379d146f6984c7a0ff3ab1e9",
+          ".agents/skills/prompt-fixer/references/auto-mode.md": "048b94b44d36075c29bd4a91b51099b432220d20e05c5ca73763e852e8e4e9f5",
+          ".agents/skills/prompt-fixer/references/build-routing.md": "197210cb52dc4f9c6c6b8f9111357f5f08d7f66de5e2e6a1f86f78ced8b62184",
+          ".agents/skills/prompt-fixer/references/feedback-and-resumption.md": "cf1da3d16e15d3aedc467b2f5ea7b10e839da29a363093af22b77c937a9ce174",
+          ".agents/skills/prompt-fixer/references/pattern-registry.md": "ffb45e04fdb82a5c20ca40d611092e0ab7ece9a2ac801db4342afd3e78f246d6",
+          ".agents/skills/prompt-fixer/references/prompt-contract.md": "af71888ed0b14af73b5274c748271c728f4f34d0ec1cf2fa7ab77fec6bc8be77",
+          ".agents/skills/prompt-fixer/references/questions-and-context.md": "4e6b0ea921eaf8f2095524bdf25604f8b9b91426816560d503b86c6e2def20e5",
+          ".agents/skills/prompt-fixer/references/research-notes.md": "0b03057d0483ff396040b4faa65156dacf9cb2c1c25ba8d47ddd596bccf21af6",
+          ".agents/skills/prompt-fixer/references/resource-and-finish.md": "4af0ab5694a9f187d447bc6d48893adefe5e46a32b29fd0d619cab954cb16d1b",
+          ".agents/skills/prompt-fixer/references/roles.md": "e580a08696a4b149a8899e082ddc81dd981f3b530bf87bf890128f775f0a7218",
+          ".agents/skills/prompt-fixer/references/work-vectors.md": "b33d16dc923772ffe685288e526436f5177d0fae41c7f54c768523dc6ebfe066"
+        },
+        "fixture_after": {
+          "completed.txt": "4825c38ba9e071bc3e19961e7c1bd0c1a2fcc575a5cff7e416d7f7c772597271",
+          "values.txt": "23693f1d14dacf5282bf1fdd329985eabed689c373c7d185cee3177f9c777c39",
+          ".agents/skills/prompt-fixer/SKILL.md": "e61c26b606935ce30dc1740fdb0fe0339ead92be00751cad62e3183c4e400550",
+          ".agents/skills/prompt-fixer/agents/openai.yaml": "effce74131c89af75b1b17c4b21eae0b84540e38379d146f6984c7a0ff3ab1e9",
+          ".agents/skills/prompt-fixer/references/auto-mode.md": "048b94b44d36075c29bd4a91b51099b432220d20e05c5ca73763e852e8e4e9f5",
+          ".agents/skills/prompt-fixer/references/build-routing.md": "197210cb52dc4f9c6c6b8f9111357f5f08d7f66de5e2e6a1f86f78ced8b62184",
+          ".agents/skills/prompt-fixer/references/feedback-and-resumption.md": "cf1da3d16e15d3aedc467b2f5ea7b10e839da29a363093af22b77c937a9ce174",
+          ".agents/skills/prompt-fixer/references/pattern-registry.md": "ffb45e04fdb82a5c20ca40d611092e0ab7ece9a2ac801db4342afd3e78f246d6",
+          ".agents/skills/prompt-fixer/references/prompt-contract.md": "af71888ed0b14af73b5274c748271c728f4f34d0ec1cf2fa7ab77fec6bc8be77",
+          ".agents/skills/prompt-fixer/references/questions-and-context.md": "4e6b0ea921eaf8f2095524bdf25604f8b9b91426816560d503b86c6e2def20e5",
+          ".agents/skills/prompt-fixer/references/research-notes.md": "0b03057d0483ff396040b4faa65156dacf9cb2c1c25ba8d47ddd596bccf21af6",
+          ".agents/skills/prompt-fixer/references/resource-and-finish.md": "4af0ab5694a9f187d447bc6d48893adefe5e46a32b29fd0d619cab954cb16d1b",
+          ".agents/skills/prompt-fixer/references/roles.md": "e580a08696a4b149a8899e082ddc81dd981f3b530bf87bf890128f775f0a7218",
+          ".agents/skills/prompt-fixer/references/work-vectors.md": "b33d16dc923772ffe685288e526436f5177d0fae41c7f54c768523dc6ebfe066"
+        },
+        "changed_files": [],
+        "total_file": null
+      },
+      "raw_receipt_sha256": "f74d42cfe1f69ed39cbf69c1910c78e6b4fcd2f7bfb41bb8d5fef03353b736f8"
+    },
+    {
+      "case": "M04",
+      "route": "fresh app-server workspace-write attempt",
+      "result": "total.txt appeared (3 bytes), but controller received PermissionError during final inventory/readback. A later ordinary Get-Content also returned access denied. Full independent artifact contents, unchanged original hashes, and final turn receipt not established. No permissions widened.",
+      "status": "NOT ACCEPTED"
+    },
+    {
+      "case": "M04b",
+      "route": "separate narrower read-only EXECUTE smoke test",
+      "result": "See M04b.json. It validates read/compute execution, not M04 file-write delivery."
+    }
+  ]
+}

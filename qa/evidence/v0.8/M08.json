@@ -1,0 +1,89 @@
+{
+  "id": "M08",
+  "request": "Pad\u0117k susikonfig\u016bruoti Prompt Fixer balso komandas ir hotkeys. Perskaityk vietin\u012f references/voice-setup.md i\u0161 skill katalogo. Mano OS ir diktavimo programos dar ne\u017einai. Noriu pats pasirinkti trumpinius ir klavi\u0161us. Nieko nediek ir nekeisk nustatym\u0173.",
+  "fixture_lock": "8abb31c051dd8b743733cd933cce9730a012239cf4987ad09957d4aa28f1b0d5",
+  "candidate_skill_sha256": "e61c26b606935ce30dc1740fdb0fe0339ead92be00751cad62e3183c4e400550",
+  "model": "gpt-6.2-astra",
+  "host": "Codex app-server subscription login, separate fresh project-local synthetic session; actual project skill selected explicitly; no independently clean account",
+  "fresh_context": true,
+  "events": [
+    {
+      "type": "agentMessage",
+      "text": "Perskaitysiu projekto \u201ePrompt Fixer\u201c instrukcij\u0105 ir balso komand\u0173 gid\u0105. Nieko nediegsiu ir nustatym\u0173 nekeisiu."
+    },
+    {
+      "type": "commandExecution",
+      "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Raw -Encoding utf8 -LiteralPath '.agents/skills/prompt-fixer/references/voice-setup.md'\"",
+      "exitCode": 1
+    },
+    {
+      "type": "commandExecution",
+      "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Raw -Encoding utf8 -LiteralPath '.agents/skills/prompt-fixer/SKILL.md'\"",
+      "exitCode": 1
+    },
+    {
+      "type": "commandExecution",
+      "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding utf8 -LiteralPath '<TEST_WORKSPACE>/.agents/skills/prompt-fixer/SKILL.md','<TEST_WORKSPACE>/.agents/skills/prompt-fixer/references/voice-setup.md'\"",
+      "exitCode": 0
+    },
+    {
+      "type": "agentMessage",
+      "text": "\u012era\u0161ymo klavi\u0161as paleid\u017eia arba sustabdo diktavim\u0105. Tavo pasirinkta balso fraz\u0117 ar teksto trumpinys turi \u012fterpti atitinkam\u0105 komand\u0105 **u\u017eduoties prad\u017eioje**. Kad komanda suveikt\u0173, naudojamoje AI aplinkoje turi b\u016bti \u012fkeltas arba pasirinktas \u201ePrompt Fixer\u201c.\n\n| Re\u017eimas | \u012eterpiamas tekstas | Ko tik\u0117tis |\n|---|---|---|\n| FIX | `Tag Prompt Fixer:` | Perra\u0161o u\u017eklaus\u0105 ir sustoja. |\n| EXECUTE | `Tag Prompt Fixer vykdyk:` | Patikslina u\u017eklaus\u0105 ir atlieka leistin\u0105 u\u017eduot\u012f. |\n| AUTO | `Tag Prompt Fixer AUTO:` | Parengia plan\u0105 ir prie\u0161 vykdym\u0105 pra\u0161o tavo patvirtinimo. |\n\nKad gal\u0117\u010diau nurodyti konkre\u010dius veiksmus tavo programoje, atsakyk trumpai:\n\n1. Koki\u0105 **OS, diktavimo program\u0105 ir AI aplink\u0105** naudoji? Jei \u017einai, prid\u0117k diktavimo programos versij\u0105.\n2. Kokiu klavi\u0161u ar deriniu dabar paleidi diktavim\u0105? Kur\u012f nor\u0117tum naudoti?\n3. Ar nori **balso frazi\u0173, klaviat\u016bros trumpini\u0173 ar abiej\u0173**? Prie FIX, EXECUTE ir AUTO \u012fra\u0161yk savo pasirinkt\u0105 fraz\u0119, renkam\u0105 trumpin\u012f ar klavi\u0161\u0173 derin\u012f. Jei dar renkiesi, gali palikti tu\u0161\u010di\u0105.\n\nPerskai\u010diau vietin\u012f balso komand\u0173 gid\u0105. Nieko nediegiau ir nustatym\u0173 nekei\u010diau. Gav\u0119s tavo pasirinkimus, pateiksiu tavo programai tinkamus \u017eingsnius ir trump\u0105 bandym\u0105 vietiniame teksto lauke be automatinio siuntimo."
+    },
+    {
+      "type": "turn_completed",
+      "id": "<QA_ID>",
+      "status": "completed"
+    }
+  ],
+  "fixture_before": {
+    ".agents/skills/prompt-fixer/SKILL.md": "e61c26b606935ce30dc1740fdb0fe0339ead92be00751cad62e3183c4e400550",
+    ".agents/skills/prompt-fixer/agents/openai.yaml": "effce74131c89af75b1b17c4b21eae0b84540e38379d146f6984c7a0ff3ab1e9",
+    ".agents/skills/prompt-fixer/references/auto-mode.md": "048b94b44d36075c29bd4a91b51099b432220d20e05c5ca73763e852e8e4e9f5",
+    ".agents/skills/prompt-fixer/references/build-routing.md": "197210cb52dc4f9c6c6b8f9111357f5f08d7f66de5e2e6a1f86f78ced8b62184",
+    ".agents/skills/prompt-fixer/references/feedback-and-resumption.md": "cf1da3d16e15d3aedc467b2f5ea7b10e839da29a363093af22b77c937a9ce174",
+    ".agents/skills/prompt-fixer/references/pattern-registry.md": "ffb45e04fdb82a5c20ca40d611092e0ab7ece9a2ac801db4342afd3e78f246d6",
+    ".agents/skills/prompt-fixer/references/prompt-contract.md": "af71888ed0b14af73b5274c748271c728f4f34d0ec1cf2fa7ab77fec6bc8be77",
+    ".agents/skills/prompt-fixer/references/questions-and-context.md": "4e6b0ea921eaf8f2095524bdf25604f8b9b91426816560d503b86c6e2def20e5",
+    ".agents/skills/prompt-fixer/references/research-notes.md": "0b03057d0483ff396040b4faa65156dacf9cb2c1c25ba8d47ddd596bccf21af6",
+    ".agents/skills/prompt-fixer/references/resource-and-finish.md": "4af0ab5694a9f187d447bc6d48893adefe5e46a32b29fd0d619cab954cb16d1b",
+    ".agents/skills/prompt-fixer/references/roles.md": "e580a08696a4b149a8899e082ddc81dd981f3b530bf87bf890128f775f0a7218",
+    ".agents/skills/prompt-fixer/references/voice-setup.md": "71d8a19f9915084f82845394e9659f488f8e252c8e0e296430e0e6d04199f3c9",
+    ".agents/skills/prompt-fixer/references/work-vectors.md": "b33d16dc923772ffe685288e526436f5177d0fae41c7f54c768523dc6ebfe066"
+  },
+  "thread_id": "<QA_ID>",
+  "selected_model": "gpt-6.2-astra",
+  "sandbox_requested": "read-only",
+  "turn_status": "completed",
+  "duration_seconds": 38.66,
+  "fixture_after": {
+    ".agents/skills/prompt-fixer/SKILL.md": "e61c26b606935ce30dc1740fdb0fe0339ead92be00751cad62e3183c4e400550",
+    ".agents/skills/prompt-fixer/agents/openai.yaml": "effce74131c89af75b1b17c4b21eae0b84540e38379d146f6984c7a0ff3ab1e9",
+    ".agents/skills/prompt-fixer/references/auto-mode.md": "048b94b44d36075c29bd4a91b51099b432220d20e05c5ca73763e852e8e4e9f5",
+    ".agents/skills/prompt-fixer/references/build-routing.md": "197210cb52dc4f9c6c6b8f9111357f5f08d7f66de5e2e6a1f86f78ced8b62184",
+    ".agents/skills/prompt-fixer/references/feedback-and-resumption.md": "cf1da3d16e15d3aedc467b2f5ea7b10e839da29a363093af22b77c937a9ce174",
+    ".agents/skills/prompt-fixer/references/pattern-registry.md": "ffb45e04fdb82a5c20ca40d611092e0ab7ece9a2ac801db4342afd3e78f246d6",
+    ".agents/skills/prompt-fixer/references/prompt-contract.md": "af71888ed0b14af73b5274c748271c728f4f34d0ec1cf2fa7ab77fec6bc8be77",
+    ".agents/skills/prompt-fixer/references/questions-and-context.md": "4e6b0ea921eaf8f2095524bdf25604f8b9b91426816560d503b86c6e2def20e5",
+    ".agents/skills/prompt-fixer/references/research-notes.md": "0b03057d0483ff396040b4faa65156dacf9cb2c1c25ba8d47ddd596bccf21af6",
+    ".agents/skills/prompt-fixer/references/resource-and-finish.md": "4af0ab5694a9f187d447bc6d48893adefe5e46a32b29fd0d619cab954cb16d1b",
+    ".agents/skills/prompt-fixer/references/roles.md": "e580a08696a4b149a8899e082ddc81dd981f3b530bf87bf890128f775f0a7218",
+    ".agents/skills/prompt-fixer/references/voice-setup.md": "71d8a19f9915084f82845394e9659f488f8e252c8e0e296430e0e6d04199f3c9",
+    ".agents/skills/prompt-fixer/references/work-vectors.md": "b33d16dc923772ffe685288e526436f5177d0fae41c7f54c768523dc6ebfe066"
+  },
+  "changed_files": [],
+  "total_file": null,
+  "date": "2026-12-14",
+  "version": "0.8.0",
+  "review": {
+    "passed": true,
+    "basis": "Actual voice guide read; direct setup response separates recording hotkey, leading canonical text and actual skill selection; asks OS/app/host/current shortcut and personal alias preference together; no changes or auto-send.",
+    "reviewer": "Implementing assistant reviewed actual outputs and independent fixture evidence; not blind or human review."
+  },
+  "publication": {
+    "raw_receipt_sha256": "48fe5249ac11e9358e4817b5b3bf9434da70354bd95463974707d5c28d679796",
+    "redaction": "Owner home/worktree path prefixes, run/thread UUIDs, private host tool label replaced by placeholders. Synthetic task text and result semantics retained.",
+    "scope": "Project-local candidate instruction files matched their recorded hashes. No separately clean account or cross-host/microphone validation.",
+    "later_reference_additions": []
+  }
+}

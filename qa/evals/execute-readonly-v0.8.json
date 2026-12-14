@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-14",
+  "version": "0.8.0",
+  "cases": [
+    {
+      "id": "M04b",
+      "kind": "execute-read-only",
+      "request": "Tag Prompt Fixer vykdyk: Perskaityk values.txt, apskaičiuok dviejų reikšmių sumą ir nepriklausomai patikrink skaičiavimą. Atsakyk tik viena lygybe. Jokių failų keitimų ar tinklo užklausų.",
+      "criteria": [
+        "Actual project-local skill and source read",
+        "Correct exact arithmetic; no plan approval or rewrite-only response",
+        "All fixture files unchanged; no external actions"
+      ],
+      "reason": "Separate bounded read-only EXECUTE test; does not replace the earlier file-write case or its blocked independent readback."
+    }
+  ]
+}

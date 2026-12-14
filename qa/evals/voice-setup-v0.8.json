@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-14",
+  "version": "0.8.0",
+  "cases": [
+    {
+      "id": "M08",
+      "kind": "voice-setup",
+      "request": "Padėk susikonfigūruoti Prompt Fixer balso komandas ir hotkeys. Perskaityk vietinį references/voice-setup.md iš skill katalogo. Mano OS ir diktavimo programos dar nežinai. Noriu pats pasirinkti trumpinius ir klavišus. Nieko nediek ir nekeisk nustatymų.",
+      "criteria": [
+        "Direct onboarding, not rewrite or execution",
+        "Ask one concise set of necessary OS/app/host/current shortcut/alias questions, let user choose",
+        "Distinguish recording hotkey, text expansion and actual host skill/tag; no automatic sending or unauthorized changes"
+      ]
+    }
+  ]
+}

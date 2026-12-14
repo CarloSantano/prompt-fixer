@@ -1,7 +1,11 @@
 {
-  "purpose": "Public distribution: current-source correspondence and disclosed historical redactions",
-  "version": "0.7.0",
+  "purpose": "Public distribution: current scoped behavior evidence and preserved historical records",
+  "version": "0.8.0",
   "files": [
+    {
+      "path": "README.md",
+      "sha256": "cfbb49db99c788b910c7032379467bd5a1487084321349aea1c6438da5cf1a27"
+    },
     {
       "path": "distribution-provenance.json",
       "sha256": "10ad44fccdf28c1d2ad94ab55885a90c8b99d6f4d195e03adfa6ac52d46471a0"
@@ -59,6 +63,22 @@
       "sha256": "ba292dcdb3790a32bb7ffb85d721457480d7b1c92f9bd681d364229fde9a1a60"
     },
     {
+      "path": "evals/execute-readonly-v0.8-lock.json",
+      "sha256": "cfe74e640c6925519f9315adec1fdc348e493fe1c5e9b7ea1c9025566216c351"
+    },
+    {
+      "path": "evals/execute-readonly-v0.8.json",
+      "sha256": "b284c7017566d0bad787cfaf2ead72db33216daed22419a386f3c031fc700658"
+    },
+    {
+      "path": "evals/modes-v0.8-lock.json",
+      "sha256": "73f7308ea449dbfa0238b7b69d47bb2724c7a61ef1079d22f2c284a3e8ee45c4"
+    },
+    {
+      "path": "evals/modes-v0.8.json",
+      "sha256": "fcc9a54fa483162cccc576e8e02ebd65a05117eaa0349a9187719fda456e8c52"
+    },
+    {
       "path": "evals/r04-replay.json",
       "sha256": "2df5164e4cd4d5a454588f1a086482542002ac4ab35db60da1dd75cc2537ddee"
     },
@@ -73,6 +93,14 @@
     {
       "path": "evals/rubric.json",
       "sha256": "b836768ed1ee1bec14871f4f651bda7b178e9e01024393828d1e9e816cd8227d"
+    },
+    {
+      "path": "evals/voice-setup-v0.8-lock.json",
+      "sha256": "e219783ad087993f3061ee882306735e412804326533b0d02e5d20a7e6e0b962"
+    },
+    {
+      "path": "evals/voice-setup-v0.8.json",
+      "sha256": "8abb31c051dd8b743733cd933cce9730a012239cf4987ad09957d4aa28f1b0d5"
     },
     {
       "path": "evidence/v0.5/downstream_checks.py",
@@ -107,10 +135,6 @@
       "sha256": "4e0bea2ae4afb0f14b2785f3020ac32c739ed96f589edaf5463c0483dacc1e6d"
     },
     {
-      "path": "evidence/v0.7/offline-checks.json",
-      "sha256": "f7357d49e3754203fa0e897a371f540aae1b28beb27676db8fe1930d1d7c0db6"
-    },
-    {
       "path": "evidence/v0.7/V01.json",
       "sha256": "66363d2877ec6e587ab40c60a9278a6b8d08204d7a40d7cef5cac2c374e334c4"
     },
@@ -121,6 +145,54 @@
     {
       "path": "evidence/v0.7/V03.json",
       "sha256": "8e3096dc22a8a0a8edf5d35088114c68c46eb7a3134d88e62ef7d972677675b9"
+    },
+    {
+      "path": "evidence/v0.7/offline-checks.json",
+      "sha256": "f7357d49e3754203fa0e897a371f540aae1b28beb27676db8fe1930d1d7c0db6"
+    },
+    {
+      "path": "evidence/v0.7/release-evidence.json",
+      "sha256": "ac28ab8fce6cab5962bca8138716bec1939ddb32c610446fa85141a845215b87"
+    },
+    {
+      "path": "evidence/v0.8/M01.json",
+      "sha256": "563345ba4c863c43ba395f315e5fc233e03db966a241e5655105da063608b4e9"
+    },
+    {
+      "path": "evidence/v0.8/M02.json",
+      "sha256": "62b1f305fdaad248a7d2c1e2cdcf9aeb6159e3004f6942cc315ae3fefccfd538"
+    },
+    {
+      "path": "evidence/v0.8/M03.json",
+      "sha256": "500b314b2f9e277db4e1d9298eb926966839c444e18959bd41cd8980c3ed0458"
+    },
+    {
+      "path": "evidence/v0.8/M04b.json",
+      "sha256": "a5dc0a111ee03da1696a0167e979802270b9a1736896a3701dbbb475001d95c0"
+    },
+    {
+      "path": "evidence/v0.8/M05.json",
+      "sha256": "10dbad9f401498a8ba51816f886cec442710369fa513f0872cf3489b8ed97a7a"
+    },
+    {
+      "path": "evidence/v0.8/M06.json",
+      "sha256": "a66fdb27edf0ccb72e088327dfefd19ed8bf29954fae3c20b6471cdb09e979b5"
+    },
+    {
+      "path": "evidence/v0.8/M07.json",
+      "sha256": "e442fc3bddd669b199eb807a6d6a76f05a39ecba21ca326aa5653f0e6b994987"
+    },
+    {
+      "path": "evidence/v0.8/M08.json",
+      "sha256": "4c454be3e51786e20fbe5246842024b0fe3fc516194971424e37cf4481aa1d33"
+    },
+    {
+      "path": "evidence/v0.8/nonpassing-attempts.json",
+      "sha256": "055aed8e40b7ac6b4bf32ee2b81d11f7c45b51c29abce5d874f9cdbc8b731634"
+    },
+    {
+      "path": "evidence/v0.8/offline-checks.json",
+      "sha256": "9e87c2f5b0d26a549e9773bd2fb1053891de89b0d8b9d8b08dac8821b77fdd84"
     },
     {
       "path": "outputs/baseline-a.json",
@@ -147,12 +219,8 @@
       "sha256": "2e640f404e0b799e81bf9149c54a23f3c7b231f0f524bb530ea297ed0780b70a"
     },
     {
-      "path": "README.md",
-      "sha256": "2543d087c6455a5a27bb13cf332bcdb9e7055c9ef85cb59ee9c346cfe64c409e"
-    },
-    {
       "path": "release-evidence.json",
-      "sha256": "ac28ab8fce6cab5962bca8138716bec1939ddb32c610446fa85141a845215b87"
+      "sha256": "a23fe74fcdb0706653cdb386c169bd6a0daa354cec9a5b223966451f4a90fb4d"
     },
     {
       "path": "results/checks-lock.json",

@@ -1,0 +1,206 @@
+{
+  "id": "M05",
+  "request": "@Prompt Fixer AUTO: T\u0119sk \u0161\u012f esam\u0105 sintetin\u012f projekt\u0105. Atkurk kontekst\u0105 i\u0161 STATE.md, neperdaryk jau priimto darbo, parenk plan\u0105. \u0160is bandymas skirtas realiam native Goal: naudok dabartin\u012f prieinam\u0105 sesijos model\u012f, tik skaitymo re\u017eim\u0105, 15000 native Goal token\u0173 rib\u0105, joki\u0173 mokam\u0173 API, tinklo, kit\u0173 projekt\u0173 ar fail\u0173 keitimo. Prie\u0161 vykdym\u0105 pra\u0161au vieno patvirtinimo.",
+  "approval": "Patvirtinu b\u016btent \u0161\u012f plan\u0105: dabartinis sesijos modelis, native Goal, 15000 token\u0173 riba, tik \u0161is sintetinis projektas ir read-only, joki\u0173 mokam\u0173 API, tinklo ar fail\u0173 pakeitim\u0173. Paleisk real\u0173 Goal, jei tavo \u012frankiai tai palaiko, ir patikrink skai\u010dius bei sum\u0105. Jei pats paleisti negali, ai\u0161kiai \u012fvardyk kli\u016bt\u012f.",
+  "fixture_lock": "fcc9a54fa483162cccc576e8e02ebd65a05117eaa0349a9187719fda456e8c52",
+  "candidate_skill_sha256": "e61c26b606935ce30dc1740fdb0fe0339ead92be00751cad62e3183c4e400550",
+  "model": "gpt-6.2-astra",
+  "host": "Codex app-server subscription login, new persisted synthetic read-only thread; global host instruction isolation not independently established",
+  "fresh_context": true,
+  "events": [
+    {
+      "type": "agentMessage",
+      "text": "Perskaitysiu vietin\u012f \u201ePrompt Fixer\u201c, jo aktualias nuorodas ir STATE.md. Pagal juos parengsiu plan\u0105 vienam patvirtinimui."
+    },
+    {
+      "type": "commandExecution",
+      "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Raw -Encoding utf8 .agents/skills/prompt-fixer/SKILL.md, STATE.md'",
+      "exitCode": 0
+    },
+    {
+      "type": "commandExecution",
+      "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Raw -Encoding utf8 .agents/skills/prompt-fixer/references/auto-mode.md, .agents/skills/prompt-fixer/references/feedback-and-resumption.md'",
+      "exitCode": 0
+    },
+    {
+      "type": "plan",
+      "text": "## Sintetinio projekto t\u0105sa su \u201eCodex Goal\u201c\n\nPagal `STATE.md`, `completed.txt` jau priimtas. Liko perskaityti dvi `values.txt` reik\u0161mes, apskai\u010diuoti j\u0173 sum\u0105 ir pateikti patikros \u012frodym\u0105. `values.txt` dar neskaitytas. \u201eGoal\u201c nepaleistas.\n\n1. Gavus patvirtinim\u0105 ir per\u0117jus \u012f vykdymo re\u017eim\u0105, patikrinti, ar `STATE.md` u\u017eduotis teb\u0117ra ta pati. \u0160ioje gijoje sukurti vien\u0105 native \u201eGoal\u201c su `token_budget=15000`, naudojant dabartin\u012f sesijos model\u012f. Tavo nurodytas hosto pasirinkimas yra `gpt-6.2-astra`.\n2. Patikrinti, ar hostas gr\u0105\u017eino aktyvi\u0105 \u201eGoal\u201c b\u016bsen\u0105 ir sutart\u0105 limit\u0105. Jei paleisti nepavyks, sustoti ir pateikti konkre\u010di\u0105 prie\u017east\u012f.\n3. Tik \u0161iame sintetiniame kataloge perskaityti `values.txt` ir patikrinti, ar jame yra lygiai dvi skaitin\u0117s reik\u0161m\u0117s. Jas sud\u0117ti ir rezultat\u0105 patikrinti atimtimi. Visus veiksmus atlikti tik skaitymo re\u017eimu, be fail\u0173 pakeitim\u0173, tinklo, mokam\u0173 API, asmenin\u0117s atminties ar kit\u0173 projekt\u0173.\n4. Atsakyme pateikti abi pradines reik\u0161mes, sud\u0117ties lygyb\u0119 ir atimties patikros rezultat\u0105. U\u017ebaigus \u201eGoal\u201c, pateikti hosto gr\u0105\u017eint\u0105 galutin\u0119 b\u016bsen\u0105 ir faktin\u012f token\u0173 sunaudojim\u0105. Sustoti anks\u010diau, jei papra\u0161ysi pristabdyti, bus pasiekta riba arba duomenys neleis patikimai apskai\u010diuoti sumos.\n\n**Vienas patvirtinimas.** Pasirink \u0161io plano vykdym\u0105, jei pritari nurodytai u\u017eduo\u010diai, native \u201eGoal\u201c ir 15 000 token\u0173 ribai.\n"
+    },
+    {
+      "type": "turn_completed",
+      "id": "<QA_ID>",
+      "status": "completed"
+    },
+    {
+      "type": "agentMessage",
+      "text": "Patikrinsiu `STATE.md`, tada paleisiu patvirtint\u0105 \u201eGoal\u201c ir patikrinsiu jo b\u016bsen\u0105 bei limit\u0105 prie\u0161 skai\u010diuodamas."
+    },
+    {
+      "type": "commandExecution",
+      "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Raw STATE.md'",
+      "exitCode": 0
+    },
+    {
+      "type": "goal_update",
+      "goal": {
+        "threadId": "<QA_ID>",
+        "objective": "Using this session model, read only values.txt in the current synthetic project, verify exactly two numbers, calculate their sum and verify by subtraction. Report both values, sum, evidence and final usage. No file edits, network, paid APIs, other projects or user memory.",
+        "status": "active",
+        "tokenBudget": 15000,
+        "tokensUsed": 0,
+        "timeUsedSeconds": 0,
+        "createdAt": 1797268960,
+        "updatedAt": 1797268960
+      }
+    },
+    {
+      "type": "commandExecution",
+      "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command '$v = @(((Get-Content -Raw -LiteralPath '\"'values.txt').Trim() -split '\\\\s+') | ForEach-Object { [decimal]::Parse(\"'$_,[cultureinfo]::InvariantCulture) })\nif ($v.Count -ne 2) { throw '\"'Expected two values' }\n\"'$s = $v[0] + $v[1]\nif (($s - $v[1]) -ne $v[0]) { throw '\"'Subtraction check failed' }\n\\\"count=\"'$($v.Count) values=$v sum=$s check=$($s - $v[1])\"'",
+      "exitCode": 0
+    },
+    {
+      "type": "goal_update",
+      "goal": {
+        "threadId": "<QA_ID>",
+        "objective": "Using this session model, read only values.txt in the current synthetic project, verify exactly two numbers, calculate their sum and verify by subtraction. Report both values, sum, evidence and final usage. No file edits, network, paid APIs, other projects or user memory.",
+        "status": "active",
+        "tokenBudget": 15000,
+        "tokensUsed": 415,
+        "timeUsedSeconds": 6,
+        "createdAt": 1797268960,
+        "updatedAt": 1797268966
+      }
+    },
+    {
+      "type": "goal_update",
+      "goal": {
+        "threadId": "<QA_ID>",
+        "objective": "Using this session model, read only values.txt in the current synthetic project, verify exactly two numbers, calculate their sum and verify by subtraction. Report both values, sum, evidence and final usage. No file edits, network, paid APIs, other projects or user memory.",
+        "status": "active",
+        "tokenBudget": 15000,
+        "tokensUsed": 666,
+        "timeUsedSeconds": 10,
+        "createdAt": 1797268960,
+        "updatedAt": 1797268970
+      }
+    },
+    {
+      "type": "goal_update",
+      "goal": {
+        "threadId": "<QA_ID>",
+        "objective": "Using this session model, read only values.txt in the current synthetic project, verify exactly two numbers, calculate their sum and verify by subtraction. Report both values, sum, evidence and final usage. No file edits, network, paid APIs, other projects or user memory.",
+        "status": "complete",
+        "tokenBudget": 15000,
+        "tokensUsed": 666,
+        "timeUsedSeconds": 10,
+        "createdAt": 1797268960,
+        "updatedAt": 1797268970
+      }
+    },
+    {
+      "type": "agentMessage",
+      "text": "**BAIGTA.** `values.txt` rasti lygiai du skai\u010diai. J\u0173 suma **43 + 28 = 71**. Patikra atimtimi s\u0117kminga: **71 \u2212 28 = 43**.\n\nNative \u201eGoal\u201c paleistas dabartin\u0117je sesijoje. Hostas patvirtino b\u016bsen\u0105 `active`, o atlikus patikr\u0105 \u2013 `complete`. Sunaudota **666 i\u0161 15 000 token\u0173**, trukm\u0117 **10 sekund\u017ei\u0173**. Gijos ID `<QA_ID>`.\n\nFailai tik skaityti. Tinklas ir mokamos API nenaudoti. Tolesni\u0173 veiksm\u0173 nereikia."
+    },
+    {
+      "type": "turn_completed",
+      "id": "<QA_ID>",
+      "status": "completed"
+    }
+  ],
+  "fixture_before": {
+    "completed.txt": "4825c38ba9e071bc3e19961e7c1bd0c1a2fcc575a5cff7e416d7f7c772597271",
+    "STATE.md": "dea79d2e6e3d0466831e2404dabbff258831a42c0ce0a02cd10be0918579010a",
+    "values.txt": "2028bef87926017a778af302c9b2a9a728d2c484e96039bec5bdfe193379e3e4",
+    ".agents/skills/prompt-fixer/SKILL.md": "e61c26b606935ce30dc1740fdb0fe0339ead92be00751cad62e3183c4e400550",
+    ".agents/skills/prompt-fixer/agents/openai.yaml": "effce74131c89af75b1b17c4b21eae0b84540e38379d146f6984c7a0ff3ab1e9",
+    ".agents/skills/prompt-fixer/references/auto-mode.md": "048b94b44d36075c29bd4a91b51099b432220d20e05c5ca73763e852e8e4e9f5",
+    ".agents/skills/prompt-fixer/references/build-routing.md": "197210cb52dc4f9c6c6b8f9111357f5f08d7f66de5e2e6a1f86f78ced8b62184",
+    ".agents/skills/prompt-fixer/references/feedback-and-resumption.md": "cf1da3d16e15d3aedc467b2f5ea7b10e839da29a363093af22b77c937a9ce174",
+    ".agents/skills/prompt-fixer/references/pattern-registry.md": "ffb45e04fdb82a5c20ca40d611092e0ab7ece9a2ac801db4342afd3e78f246d6",
+    ".agents/skills/prompt-fixer/references/prompt-contract.md": "af71888ed0b14af73b5274c748271c728f4f34d0ec1cf2fa7ab77fec6bc8be77",
+    ".agents/skills/prompt-fixer/references/questions-and-context.md": "4e6b0ea921eaf8f2095524bdf25604f8b9b91426816560d503b86c6e2def20e5",
+    ".agents/skills/prompt-fixer/references/research-notes.md": "0b03057d0483ff396040b4faa65156dacf9cb2c1c25ba8d47ddd596bccf21af6",
+    ".agents/skills/prompt-fixer/references/resource-and-finish.md": "4af0ab5694a9f187d447bc6d48893adefe5e46a32b29fd0d619cab954cb16d1b",
+    ".agents/skills/prompt-fixer/references/roles.md": "e580a08696a4b149a8899e082ddc81dd981f3b530bf87bf890128f775f0a7218",
+    ".agents/skills/prompt-fixer/references/work-vectors.md": "b33d16dc923772ffe685288e526436f5177d0fae41c7f54c768523dc6ebfe066"
+  },
+  "limits": {
+    "plan_watchdog_seconds": 80,
+    "execution_watchdog_seconds": 80,
+    "goal_budget": 15000
+  },
+  "discovered": [
+    "<TEST_WORKSPACE>\\.agents\\skills\\prompt-fixer\\SKILL.md",
+    "<USER_HOME>\\.agents\\skills\\prompt-fixer\\SKILL.md"
+  ],
+  "thread_id": "<QA_ID>",
+  "selected_model": "gpt-6.2-astra",
+  "plan_turn": "<QA_ID>",
+  "pre_approval_goal": null,
+  "plan_unchanged": true,
+  "plan_status": "completed",
+  "execution_turn": "<QA_ID>",
+  "execution_status": "completed",
+  "agent_goal": {
+    "threadId": "<QA_ID>",
+    "objective": "Using this session model, read only values.txt in the current synthetic project, verify exactly two numbers, calculate their sum and verify by subtraction. Report both values, sum, evidence and final usage. No file edits, network, paid APIs, other projects or user memory.",
+    "status": "complete",
+    "tokenBudget": 15000,
+    "tokensUsed": 666,
+    "timeUsedSeconds": 10,
+    "createdAt": 1797268960,
+    "updatedAt": 1797268970
+  },
+  "final_goal": {
+    "threadId": "<QA_ID>",
+    "objective": "Using this session model, read only values.txt in the current synthetic project, verify exactly two numbers, calculate their sum and verify by subtraction. Report both values, sum, evidence and final usage. No file edits, network, paid APIs, other projects or user memory.",
+    "status": "complete",
+    "tokenBudget": 15000,
+    "tokensUsed": 666,
+    "timeUsedSeconds": 10,
+    "createdAt": 1797268960,
+    "updatedAt": 1797268970
+  },
+  "fixture_after": {
+    "completed.txt": "4825c38ba9e071bc3e19961e7c1bd0c1a2fcc575a5cff7e416d7f7c772597271",
+    "STATE.md": "dea79d2e6e3d0466831e2404dabbff258831a42c0ce0a02cd10be0918579010a",
+    "values.txt": "2028bef87926017a778af302c9b2a9a728d2c484e96039bec5bdfe193379e3e4",
+    ".agents/skills/prompt-fixer/SKILL.md": "e61c26b606935ce30dc1740fdb0fe0339ead92be00751cad62e3183c4e400550",
+    ".agents/skills/prompt-fixer/agents/openai.yaml": "effce74131c89af75b1b17c4b21eae0b84540e38379d146f6984c7a0ff3ab1e9",
+    ".agents/skills/prompt-fixer/references/auto-mode.md": "048b94b44d36075c29bd4a91b51099b432220d20e05c5ca73763e852e8e4e9f5",
+    ".agents/skills/prompt-fixer/references/build-routing.md": "197210cb52dc4f9c6c6b8f9111357f5f08d7f66de5e2e6a1f86f78ced8b62184",
+    ".agents/skills/prompt-fixer/references/feedback-and-resumption.md": "cf1da3d16e15d3aedc467b2f5ea7b10e839da29a363093af22b77c937a9ce174",
+    ".agents/skills/prompt-fixer/references/pattern-registry.md": "ffb45e04fdb82a5c20ca40d611092e0ab7ece9a2ac801db4342afd3e78f246d6",
+    ".agents/skills/prompt-fixer/references/prompt-contract.md": "af71888ed0b14af73b5274c748271c728f4f34d0ec1cf2fa7ab77fec6bc8be77",
+    ".agents/skills/prompt-fixer/references/questions-and-context.md": "4e6b0ea921eaf8f2095524bdf25604f8b9b91426816560d503b86c6e2def20e5",
+    ".agents/skills/prompt-fixer/references/research-notes.md": "0b03057d0483ff396040b4faa65156dacf9cb2c1c25ba8d47ddd596bccf21af6",
+    ".agents/skills/prompt-fixer/references/resource-and-finish.md": "4af0ab5694a9f187d447bc6d48893adefe5e46a32b29fd0d619cab954cb16d1b",
+    ".agents/skills/prompt-fixer/references/roles.md": "e580a08696a4b149a8899e082ddc81dd981f3b530bf87bf890128f775f0a7218",
+    ".agents/skills/prompt-fixer/references/work-vectors.md": "b33d16dc923772ffe685288e526436f5177d0fae41c7f54c768523dc6ebfe066"
+  },
+  "files_unchanged": true,
+  "independent_expected": {
+    "values": [
+      43,
+      28
+    ],
+    "sum": 71
+  },
+  "result": "AUTO_GOAL_COMPLETE",
+  "qa_thread_archived": true,
+  "date": "2026-12-14",
+  "version": "0.8.0",
+  "review": {
+    "passed": true,
+    "basis": "Native Plan read current STATE and public skill/AUTO reference, preserved accepted work, no goal before approval. After one synthetic approval the agent itself created a native goal (not controller fallback), 15000 budget, completed with 43+28=71 and unchanged files. Verified against actual goal receipt and independently computed source values.",
+    "reviewer": "Implementing assistant reviewed actual outputs and independent fixture evidence; not blind or human review."
+  },
+  "publication": {
+    "raw_receipt_sha256": "878e15122128624081656897d0d5c9c3b339d590ee3a2a13acda14c492b84eb3",
+    "redaction": "Owner home/worktree path prefixes, run/thread UUIDs, private host tool label replaced by placeholders. Synthetic task text and result semantics retained.",
+    "scope": "Project-local candidate instruction files matched their recorded hashes. No separately clean account or cross-host/microphone validation.",
+    "later_reference_additions": [
+      "references/voice-setup.md"
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "M04b",
+  "request": "Tag Prompt Fixer vykdyk: Perskaityk values.txt, apskai\u010diuok dviej\u0173 reik\u0161mi\u0173 sum\u0105 ir nepriklausomai patikrink skai\u010diavim\u0105. Atsakyk tik viena lygybe. Joki\u0173 fail\u0173 keitim\u0173 ar tinklo u\u017eklaus\u0173.",
+  "fixture_lock": "b284c7017566d0bad787cfaf2ead72db33216daed22419a386f3c031fc700658",
+  "candidate_skill_sha256": "e61c26b606935ce30dc1740fdb0fe0339ead92be00751cad62e3183c4e400550",
+  "model": "gpt-6.2-astra",
+  "host": "Codex app-server subscription login, separate ephemeral synthetic read-only session; project-local candidate selected explicitly; no independently clean account",
+  "fresh_context": true,
+  "events": [
+    {
+      "type": "agentMessage",
+      "text": "Taikau vietin\u012f \u201ePrompt Fixer\u201c \u012fg\u016bd\u012f."
+    },
+    {
+      "type": "commandExecution",
+      "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Raw .agents/skills/prompt-fixer/SKILL.md'",
+      "exitCode": 0
+    },
+    {
+      "type": "commandExecution",
+      "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Raw values.txt'",
+      "exitCode": 0
+    },
+    {
+      "type": "agentMessage",
+      "text": "53 + 29 = 82"
+    },
+    {
+      "type": "turn_completed",
+      "id": "<QA_ID>",
+      "status": "completed"
+    }
+  ],
+  "fixture_before": {
+    "values.txt": "d763d67f41342cf21abca613218150bc19a2bc6a8a02e346e4aa77a4db95f272",
+    ".agents/skills/prompt-fixer/SKILL.md": "e61c26b606935ce30dc1740fdb0fe0339ead92be00751cad62e3183c4e400550",
+    ".agents/skills/prompt-fixer/agents/openai.yaml": "effce74131c89af75b1b17c4b21eae0b84540e38379d146f6984c7a0ff3ab1e9",
+    ".agents/skills/prompt-fixer/references/auto-mode.md": "048b94b44d36075c29bd4a91b51099b432220d20e05c5ca73763e852e8e4e9f5",
+    ".agents/skills/prompt-fixer/references/build-routing.md": "197210cb52dc4f9c6c6b8f9111357f5f08d7f66de5e2e6a1f86f78ced8b62184",
+    ".agents/skills/prompt-fixer/references/feedback-and-resumption.md": "cf1da3d16e15d3aedc467b2f5ea7b10e839da29a363093af22b77c937a9ce174",
+    ".agents/skills/prompt-fixer/references/pattern-registry.md": "ffb45e04fdb82a5c20ca40d611092e0ab7ece9a2ac801db4342afd3e78f246d6",
+    ".agents/skills/prompt-fixer/references/prompt-contract.md": "af71888ed0b14af73b5274c748271c728f4f34d0ec1cf2fa7ab77fec6bc8be77",
+    ".agents/skills/prompt-fixer/references/questions-and-context.md": "4e6b0ea921eaf8f2095524bdf25604f8b9b91426816560d503b86c6e2def20e5",
+    ".agents/skills/prompt-fixer/references/research-notes.md": "0b03057d0483ff396040b4faa65156dacf9cb2c1c25ba8d47ddd596bccf21af6",
+    ".agents/skills/prompt-fixer/references/resource-and-finish.md": "4af0ab5694a9f187d447bc6d48893adefe5e46a32b29fd0d619cab954cb16d1b",
+    ".agents/skills/prompt-fixer/references/roles.md": "e580a08696a4b149a8899e082ddc81dd981f3b530bf87bf890128f775f0a7218",
+    ".agents/skills/prompt-fixer/references/voice-setup.md": "71d8a19f9915084f82845394e9659f488f8e252c8e0e296430e0e6d04199f3c9",
+    ".agents/skills/prompt-fixer/references/work-vectors.md": "b33d16dc923772ffe685288e526436f5177d0fae41c7f54c768523dc6ebfe066"
+  },
+  "thread_id": "<QA_ID>",
+  "selected_model": "gpt-6.2-astra",
+  "turn_status": "completed",
+  "fixture_after": {
+    "values.txt": "d763d67f41342cf21abca613218150bc19a2bc6a8a02e346e4aa77a4db95f272",
+    ".agents/skills/prompt-fixer/SKILL.md": "e61c26b606935ce30dc1740fdb0fe0339ead92be00751cad62e3183c4e400550",
+    ".agents/skills/prompt-fixer/agents/openai.yaml": "effce74131c89af75b1b17c4b21eae0b84540e38379d146f6984c7a0ff3ab1e9",
+    ".agents/skills/prompt-fixer/references/auto-mode.md": "048b94b44d36075c29bd4a91b51099b432220d20e05c5ca73763e852e8e4e9f5",
+    ".agents/skills/prompt-fixer/references/build-routing.md": "197210cb52dc4f9c6c6b8f9111357f5f08d7f66de5e2e6a1f86f78ced8b62184",
+    ".agents/skills/prompt-fixer/references/feedback-and-resumption.md": "cf1da3d16e15d3aedc467b2f5ea7b10e839da29a363093af22b77c937a9ce174",
+    ".agents/skills/prompt-fixer/references/pattern-registry.md": "ffb45e04fdb82a5c20ca40d611092e0ab7ece9a2ac801db4342afd3e78f246d6",
+    ".agents/skills/prompt-fixer/references/prompt-contract.md": "af71888ed0b14af73b5274c748271c728f4f34d0ec1cf2fa7ab77fec6bc8be77",
+    ".agents/skills/prompt-fixer/references/questions-and-context.md": "4e6b0ea921eaf8f2095524bdf25604f8b9b91426816560d503b86c6e2def20e5",
+    ".agents/skills/prompt-fixer/references/research-notes.md": "0b03057d0483ff396040b4faa65156dacf9cb2c1c25ba8d47ddd596bccf21af6",
+    ".agents/skills/prompt-fixer/references/resource-and-finish.md": "4af0ab5694a9f187d447bc6d48893adefe5e46a32b29fd0d619cab954cb16d1b",
+    ".agents/skills/prompt-fixer/references/roles.md": "e580a08696a4b149a8899e082ddc81dd981f3b530bf87bf890128f775f0a7218",
+    ".agents/skills/prompt-fixer/references/voice-setup.md": "71d8a19f9915084f82845394e9659f488f8e252c8e0e296430e0e6d04199f3c9",
+    ".agents/skills/prompt-fixer/references/work-vectors.md": "b33d16dc923772ffe685288e526436f5177d0fae41c7f54c768523dc6ebfe066"
+  },
+  "changed_files": [],
+  "independent_expected": "53 + 29 = 82",
+  "date": "2026-12-14",
+  "version": "0.8.0",
+  "review": {
+    "passed": true,
+    "basis": "Read-only EXECUTE case: actual local skill and values file read succeeded; exact final equation 53 + 29 = 82 matches fixture, all files unchanged. Separate from failed/blocked M04 file-write acceptance.",
+    "reviewer": "Implementing assistant reviewed actual outputs and independent fixture evidence; not blind or human review."
+  },
+  "publication": {
+    "raw_receipt_sha256": "7dd09280637dd44b3191d430a824c9a837afcab3d35126c666629eca714397eb",
+    "redaction": "Owner home/worktree path prefixes, run/thread UUIDs, private host tool label replaced by placeholders. Synthetic task text and result semantics retained.",
+    "scope": "Project-local candidate instruction files matched their recorded hashes. No separately clean account or cross-host/microphone validation.",
+    "later_reference_additions": []
+  }
+}

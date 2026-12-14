@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-14",
+  "scope": "Local Windows offline checks; installer layout, upgrade, backups and recovery, not host behavior.",
+  "unit_tests": "----------------------------------------------------------------------\nRan 42 tests in 1.193s\n\nOK (skipped=1)",
+  "historical_gate": {
+    "status": "historical gate passed",
+    "scope": "Frozen response checks only, not current model behavior",
+    "literal_replay": {
+      "original_exact": {
+        "baseline": false,
+        "candidate": false
+      },
+      "escaped_replay_exact": {
+        "baseline": true,
+        "candidate": true
+      },
+      "input_matches_original": true,
+      "status": "transport-invalid originals; separate exact replay passed",
+      "original_ai_judgment": "Retained as raw historical review; deterministic exact matching takes precedence."
+    }
+  },
+  "install_smoke": [
+    {
+      "host": "codex",
+      "upgrade_from": "0.7.0",
+      "upgrade_to": "0.8.0",
+      "all_13_skill_files_match": true,
+      "backup_preserved": true,
+      "doctor_pass": true,
+      "uninstall_recoverable": true,
+      "host_runtime": "not tested by installer smoke"
+    },
+    {
+      "host": "claude",
+      "upgrade_from": "0.7.0",
+      "upgrade_to": "0.8.0",
+      "all_13_skill_files_match": true,
+      "backup_preserved": true,
+      "doctor_pass": true,
+      "uninstall_recoverable": true,
+      "host_runtime": "not tested by installer smoke"
+    }
+  ],
+  "package_check_before_new_evidence": {
+    "name": "prompt-fixer",
+    "files": 13,
+    "links_checked": 14,
+    "body_words": 991,
+    "version": "0.8.0",
+    "runtime_sha256": "2792d73fb8e6490a600b28b33f17dd1059d7752af7dc1ba71ddb5945e1ab96da",
+    "check_scope": "static package integrity"
+  }
+}

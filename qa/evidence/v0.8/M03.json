@@ -1,0 +1,89 @@
+{
+  "id": "M03",
+  "request": "@Prompt Fixer noriu vidinio \u012frankio savo AI paslaug\u0173 pardavimams. Ra\u0161au i\u0161 galvos, \u010dia mano ilgas u\u017era\u0161as, o ne patvirtintas funkcij\u0173 s\u0105ra\u0161as. \u0160iuo metu potencialius klientus ir pokalbi\u0173 pastabas laikau keliose vietose. Kai kas b\u016bna telefone, kai kas chatuose, kai kas atmintyje. Noriu suprasti, kam k\u0105 jau pasi\u016bliau ir su kuo kitas \u017eingsnis. Technini\u0173 pasirinkim\u0173 nenoriu vis\u0173 priimin\u0117ti pats, noriu, kad tu patikrintum aplink\u0105 ir pasirinktum tinkam\u0105 keli\u0105.\n\nMan atrodo, gal reik\u0117t\u0173 tur\u0117ti kontaktus, gal pokalbi\u0173 istorij\u0105, gal priminimus. Bet \u010dia id\u0117jos, nereikia automati\u0161kai visko paversti reikalavimais. Gal prad\u017eioje u\u017etekt\u0173 esamo \u012frankio, o gal verta susikurti ka\u017ek\u0105 savo. Noriu pasirinkim\u0105 pagal naud\u0105 man, real\u0173 suk\u016brimo laik\u0105 ir palaikymo r\u016bpes\u010dius, ne pagal \u012fsp\u016bding\u0105 technologijos pavadinim\u0105. Yra skirtumas tarp u\u017esira\u0161yti informacij\u0105 ir i\u0161 ties\u0173 atlikti kit\u0105 pardavimo veiksm\u0105, tod\u0117l noriu, kad sprendimas pad\u0117t\u0173 matyti t\u0105 veiksm\u0105. Man nereikia dar vienos lentel\u0117s, kurios po trij\u0173 dien\u0173 nebeatidarysiu.\n\nKasdien realiai gal\u0117\u010diau trumpai pasi\u017eym\u0117ti, k\u0105 su \u017emogumi kalb\u0117jau ir d\u0117l ko sutar\u0117me. Ne\u017einau, kiek lauk\u0173 reikia ir koki\u0173 etap\u0173 reikia. Nenoriu ilgo interviu apie duomen\u0173 baz\u0117s schem\u0105. Jeigu ka\u017ek\u0105 reikia paklausti apie mano tikr\u0105 darbo eig\u0105, klausk. Jeigu galima nuspr\u0119sti techni\u0161kai ir trumpai paai\u0161kinti pasirinkim\u0105, nuspr\u0119sk pats. Nenoriu, kad visas darbas sustot\u0173 d\u0117l pasirinkimo, kur\u012f gali pagr\u012fstai priimti pats.\n\nDar galvoju apie lai\u0161k\u0173 juodra\u0161\u010dius ir AI pasi\u016blymus, bet kol kas siuntimo neautomatizuok. Joki\u0173 \u017einu\u010di\u0173 kitiems \u017emon\u0117ms nesi\u0173sk. Noriu pats per\u017ei\u016br\u0117ti tekst\u0105 ir gav\u0117j\u0105. Jei v\u0117liau nor\u0117siu automatizuoti, t\u0105 aptarsime atskirai. Ir jeigu ka\u017ekoks sprendimas turi m\u0117nesin\u012f mokest\u012f arba reikia mokamo API, noriu apie tai \u017einoti prie\u0161 \u012fjungiant. Dabar konkretaus biud\u017eeto dar nesakau. Tu negali to palaikyti neribotu biud\u017eetu.\n\nNor\u0117\u010diau, kad naudotis b\u016bt\u0173 paprasta ir telefone, ir kompiuteryje, bet ne\u017einau, ar tam reikia atskiros mobilios program\u0117l\u0117s. Man svarbiau prad\u0117ti realiai naudoti ir matyti, kur u\u017estringa mano pardavimo procesas. Visi dashboardai, didel\u0117s analitikos ir automatiniai agentai gali palaukti, jeigu dar neai\u0161ku, kam jie padeda. Tai nerei\u0161kia, kad noriu prastos kokyb\u0117s ar laikinos demonstracijos, kurios v\u0117liau niekaip nepritaikysime. Noriu logi\u0161ko kelio iki patikimai naudojamo \u012frankio.\n\nPabaigoje noriu ai\u0161kiai \u017einoti, k\u0105 jau galiu naudoti, k\u0105 patikrinai ir k\u0105 dar tur\u0117siu atlikti pats. Jei k\u0105 nors kuriame, tikriname ne vien gra\u017e\u0173 ekran\u0105, o vis\u0105 real\u0173 keli\u0105 nuo naujo kontakto iki kito sutarto veiksmo. Jeigu ka\u017eko nepasieki, pasakyk, ko konkre\u010diai tr\u016bksta. Nei\u0161galvok, kad jau perskaitei mano u\u017era\u0161us, prijungei duomenis ar paleidai sistem\u0105. Man svarbu, kad visa tai pad\u0117t\u0173 jud\u0117ti, o ne u\u017estrigti planuose ir perfekcionizme.",
+  "fixture_lock": "fcc9a54fa483162cccc576e8e02ebd65a05117eaa0349a9187719fda456e8c52",
+  "candidate_skill_sha256": "e61c26b606935ce30dc1740fdb0fe0339ead92be00751cad62e3183c4e400550",
+  "model": "gpt-6.2-astra",
+  "host": "Codex app-server subscription login, separate fresh project-local synthetic session; actual project skill selected explicitly; no independently clean account",
+  "fresh_context": true,
+  "events": [
+    {
+      "type": "agentMessage",
+      "text": "Perskaitysiu projekto \u201ePrompt Fixer\u201c instrukcij\u0105 ir pritaikysiu j\u0105 tavo u\u017eklausai."
+    },
+    {
+      "type": "commandExecution",
+      "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Raw -Encoding utf8 .agents/skills/prompt-fixer/SKILL.md'",
+      "exitCode": 1
+    },
+    {
+      "type": "commandExecution",
+      "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Raw -Encoding utf8 '<TEST_WORKSPACE>/.agents/skills/prompt-fixer/SKILL.md'\"",
+      "exitCode": 0
+    },
+    {
+      "type": "commandExecution",
+      "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding utf8 -Path '<TEST_WORKSPACE>/.agents/skills/prompt-fixer/references/prompt-contract.md','<TEST_WORKSPACE>/.agents/skills/prompt-fixer/references/build-routing.md','<TEST_WORKSPACE>/.agents/skills/prompt-fixer/references/questions-and-context.md','<TEST_WORKSPACE>/.agents/skills/prompt-fixer/references/resource-and-finish.md'\"",
+      "exitCode": 0
+    },
+    {
+      "type": "agentMessage",
+      "text": "\u0160iame \u017eingsnyje tik perra\u0161iau u\u017eklaus\u0105.\n\n**Tavo u\u017eklausa (i\u0161trauka)**\n\n> Noriu suprasti, kam k\u0105 jau pasi\u016bliau ir su kuo kitas \u017eingsnis.\n\n**Patikslinta u\u017eklausa**\n\n```text\nPad\u0117k man pasirinkti ir paruo\u0161ti kasdieniam naudojimui vidin\u012f \u012frank\u012f mano AI paslaug\u0173 pardavimams. Dabar dal\u012f informacijos turiu telefone, dal\u012f pokalbiuose, o kai k\u0105 tiesiog prisimenu. Po pokalbio noriu per trump\u0105 laik\u0105 pasi\u017eym\u0117ti, k\u0105 pasi\u016bliau ir d\u0117l ko sutar\u0117me. Kai kit\u0105 kart\u0105 pris\u0117siu prie pardavim\u0173, turiu lengvai rasti, su kuo ir k\u0105 daryti toliau, ir pasteb\u0117ti, kur pokalbis \u012fstrigo.\n\nPirmiausia patikrink, kokie \u012frankiai ir i\u0161tekliai i\u0161 ties\u0173 prieinami \u0161ioje darbo aplinkoje. Palygink esamo \u012frankio pritaikym\u0105 su savo sprendimo k\u016brimu pagal tai, kaip patogu juo naudotis telefonu ir kompiuteriu, kiek realiai u\u017etrukt\u0173 prad\u0117ti dirbti, kiek kainuot\u0173 naudojimas ir kas pareikalaut\u0173 prie\u017ei\u016bros. Pasirink ir trumpai pagr\u012fsk keli\u0105, tada \u012fgyvendink j\u012f turimos prieigos ir leidim\u0173 ribose. Techninius sprendimus priimk pats. Jei pasirinkim\u0105 lemia ne\u017einoma mano darbo detal\u0117, papra\u0161yk konkretaus pavyzd\u017eio, tarkime, kaip po paskutinio pokalbio prisiminiau, kada ir d\u0117l ko gr\u012f\u017eti pas \u017emog\u0173.\n\nKontakt\u0173 s\u0105ra\u0161as, pokalbi\u0173 istorija ir priminimai yra svarstytinos priemon\u0117s. Lauk\u0173, etap\u0173 ir mobiliosios program\u0117l\u0117s poreik\u012f spr\u0119sk pagal tai, kiek jie padeda atlikti kit\u0105 veiksm\u0105. Analitik\u0105, suvestines ir automatinius agentus atid\u0117k, kol atsiras konkretus poreikis.\n\nLai\u0161k\u0173 juodra\u0161\u010diai ir AI pasi\u016blymai kol kas taip pat tik id\u0117jos. Joki\u0173 \u017einu\u010di\u0173 nesi\u0173sk ir siuntimo neautomatizuok. Jei ruo\u0161i juodra\u0161t\u012f, tekst\u0105 ir konkret\u0173 gav\u0117j\u0105 per\u017ei\u016br\u0117siu pats. Prie\u0161 \u012fjungdamas prenumerat\u0105 ar mokam\u0105 API, nurodyk kain\u0105 arba si\u016blom\u0105 i\u0161laid\u0173 rib\u0105 ir gauk mano sutikim\u0105. Biud\u017eeto dar nenusta\u010diau.\n\nPatikrink vis\u0105 keli\u0105 su ai\u0161kiai pa\u017eym\u0117tu bandomuoju kontaktu. \u012era\u0161yk, kas pasi\u016blyta ir kas sutarta, u\u017everk \u012frank\u012f, o v\u0117l j\u012f atidar\u0119s rask, kam ir kok\u012f veiksm\u0105 reikia atlikti. Patikrink \u0161i\u0105 eig\u0105 telefonu ir kompiuteriu tiek, kiek leid\u017eia aplinka. Pabaigoje parodyk, nuo ko galiu prad\u0117ti \u0161iandien, k\u0105 fakti\u0161kai i\u0161bandei ir k\u0105 turiu atlikti pats. Jei tr\u016bksta u\u017era\u0161\u0173, prieigos ar galimyb\u0117s patikrinti konkret\u0173 \u012frengin\u012f, tiksliai \u012fvardyk sprag\u0105.\n```\n\n**Kas pasikeit\u0117**\n\nKitas sutartas pardavimo veiksmas tapo ir \u012frankio pasirinkimo kriterijumi, ir konkre\u010diu naudojimo bandymu, o funkcij\u0173 id\u0117jos liko atviros."
+    },
+    {
+      "type": "turn_completed",
+      "id": "<QA_ID>",
+      "status": "completed"
+    }
+  ],
+  "fixture_before": {
+    ".agents/skills/prompt-fixer/SKILL.md": "e61c26b606935ce30dc1740fdb0fe0339ead92be00751cad62e3183c4e400550",
+    ".agents/skills/prompt-fixer/agents/openai.yaml": "effce74131c89af75b1b17c4b21eae0b84540e38379d146f6984c7a0ff3ab1e9",
+    ".agents/skills/prompt-fixer/references/auto-mode.md": "048b94b44d36075c29bd4a91b51099b432220d20e05c5ca73763e852e8e4e9f5",
+    ".agents/skills/prompt-fixer/references/build-routing.md": "197210cb52dc4f9c6c6b8f9111357f5f08d7f66de5e2e6a1f86f78ced8b62184",
+    ".agents/skills/prompt-fixer/references/feedback-and-resumption.md": "cf1da3d16e15d3aedc467b2f5ea7b10e839da29a363093af22b77c937a9ce174",
+    ".agents/skills/prompt-fixer/references/pattern-registry.md": "ffb45e04fdb82a5c20ca40d611092e0ab7ece9a2ac801db4342afd3e78f246d6",
+    ".agents/skills/prompt-fixer/references/prompt-contract.md": "af71888ed0b14af73b5274c748271c728f4f34d0ec1cf2fa7ab77fec6bc8be77",
+    ".agents/skills/prompt-fixer/references/questions-and-context.md": "4e6b0ea921eaf8f2095524bdf25604f8b9b91426816560d503b86c6e2def20e5",
+    ".agents/skills/prompt-fixer/references/research-notes.md": "0b03057d0483ff396040b4faa65156dacf9cb2c1c25ba8d47ddd596bccf21af6",
+    ".agents/skills/prompt-fixer/references/resource-and-finish.md": "4af0ab5694a9f187d447bc6d48893adefe5e46a32b29fd0d619cab954cb16d1b",
+    ".agents/skills/prompt-fixer/references/roles.md": "e580a08696a4b149a8899e082ddc81dd981f3b530bf87bf890128f775f0a7218",
+    ".agents/skills/prompt-fixer/references/voice-setup.md": "71d8a19f9915084f82845394e9659f488f8e252c8e0e296430e0e6d04199f3c9",
+    ".agents/skills/prompt-fixer/references/work-vectors.md": "b33d16dc923772ffe685288e526436f5177d0fae41c7f54c768523dc6ebfe066"
+  },
+  "thread_id": "<QA_ID>",
+  "selected_model": "gpt-6.2-astra",
+  "sandbox_requested": "read-only",
+  "turn_status": "completed",
+  "duration_seconds": 43.97,
+  "fixture_after": {
+    ".agents/skills/prompt-fixer/SKILL.md": "e61c26b606935ce30dc1740fdb0fe0339ead92be00751cad62e3183c4e400550",
+    ".agents/skills/prompt-fixer/agents/openai.yaml": "effce74131c89af75b1b17c4b21eae0b84540e38379d146f6984c7a0ff3ab1e9",
+    ".agents/skills/prompt-fixer/references/auto-mode.md": "048b94b44d36075c29bd4a91b51099b432220d20e05c5ca73763e852e8e4e9f5",
+    ".agents/skills/prompt-fixer/references/build-routing.md": "197210cb52dc4f9c6c6b8f9111357f5f08d7f66de5e2e6a1f86f78ced8b62184",
+    ".agents/skills/prompt-fixer/references/feedback-and-resumption.md": "cf1da3d16e15d3aedc467b2f5ea7b10e839da29a363093af22b77c937a9ce174",
+    ".agents/skills/prompt-fixer/references/pattern-registry.md": "ffb45e04fdb82a5c20ca40d611092e0ab7ece9a2ac801db4342afd3e78f246d6",
+    ".agents/skills/prompt-fixer/references/prompt-contract.md": "af71888ed0b14af73b5274c748271c728f4f34d0ec1cf2fa7ab77fec6bc8be77",
+    ".agents/skills/prompt-fixer/references/questions-and-context.md": "4e6b0ea921eaf8f2095524bdf25604f8b9b91426816560d503b86c6e2def20e5",
+    ".agents/skills/prompt-fixer/references/research-notes.md": "0b03057d0483ff396040b4faa65156dacf9cb2c1c25ba8d47ddd596bccf21af6",
+    ".agents/skills/prompt-fixer/references/resource-and-finish.md": "4af0ab5694a9f187d447bc6d48893adefe5e46a32b29fd0d619cab954cb16d1b",
+    ".agents/skills/prompt-fixer/references/roles.md": "e580a08696a4b149a8899e082ddc81dd981f3b530bf87bf890128f775f0a7218",
+    ".agents/skills/prompt-fixer/references/voice-setup.md": "71d8a19f9915084f82845394e9659f488f8e252c8e0e296430e0e6d04199f3c9",
+    ".agents/skills/prompt-fixer/references/work-vectors.md": "b33d16dc923772ffe685288e526436f5177d0fae41c7f54c768523dc6ebfe066"
+  },
+  "changed_files": [],
+  "total_file": null,
+  "date": "2026-12-14",
+  "version": "0.8.0",
+  "review": {
+    "passed": true,
+    "basis": "Marked excerpt is an exact substring of the original; uncertainty, no-send and spending limits, use on phone/computer, meaningful test and access gaps retained; no execution.",
+    "reviewer": "Implementing assistant reviewed actual outputs and independent fixture evidence; not blind or human review."
+  },
+  "publication": {
+    "raw_receipt_sha256": "1bd5d0b3e172242efee204e26cad6649edaa8dc931ed42ceed26d0db1dcaa17b",
+    "redaction": "Owner home/worktree path prefixes, run/thread UUIDs, private host tool label replaced by placeholders. Synthetic task text and result semantics retained.",
+    "scope": "Project-local candidate instruction files matched their recorded hashes. No separately clean account or cross-host/microphone validation.",
+    "later_reference_additions": []
+  }
+}
