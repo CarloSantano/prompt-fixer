@@ -3,35 +3,77 @@
 [![Checks](https://github.com/CarloSantano/prompt-fixer/actions/workflows/ci.yml/badge.svg)](https://github.com/CarloSantano/prompt-fixer/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-**Rough idea → visible prompt improvement → execute when you ask.**
+**From rough ideas to clear prompts, real work, and approved autonomous execution.**
 
-An instruction layer for your existing AI assistant. For builders who want to
-ship useful products, services and automations without learning prompt syntax.
-No extra server, API key or model call from this package. Your AI host's access,
-tools, permissions and usage costs still apply.
+Prompt Fixer is a reusable workflow for your existing AI assistant. Speak or
+write naturally: describe the problem, not the perfect prompt. It preserves
+your intent, recovers relevant context when appropriate, chooses useful
+methods and defines what a successful result looks like. Use it for coding,
+product building, client work, research or personal projects.
+
+It provides three deliberately different modes in **one installation**.
+No new server, API key, background service or separate model is installed.
+Your host provides model access, tools, execution, permissions and usage limits.
 
 [Lietuviškai: pradžia draugui](docs/QUICKSTART_LT.md) ·
 [Download the release](https://github.com/CarloSantano/prompt-fixer/releases/latest) ·
 [Evidence and limitations](qa/README.md)
 
-## What you see
+## Three modes
 
-1. **Your request** — your actual words; long inputs use a marked excerpt.
-2. **Improved prompt** — separately copyable instructions in your language.
-3. **What changed** — one short account of concrete changes.
-
-A short status identifies rewriting versus execution. Ask for "only the final
-prompt" to skip the comparison. Specific user instructions remain in control.
-
-| Request | Behavior |
+| Say or type | What happens |
 | --- | --- |
-| Invoke with "build me a client-request app; choose the technology" | Show an improved prompt and stop before building. |
-| "Improve and execute now: add a CSV export to this project" | Inspect the available project and perform authorized work. |
-| "Does Prompt Fixer need a backend?" | Answer the question directly. |
-| Invoke without a task | Ask for the task. |
+| `@Prompt Fixer` or `Tag Prompt Fixer` + task | **FIX** — show your original request, a separately usable improved prompt, and what changed; stop before executing. |
+| `@Prompt Fixer EXECUTE` or `Tag Prompt Fixer vykdyk` + task | **EXECUTE** — clarify the request and perform the authorized work using available tools; verify and report results. |
+| `@Prompt Fixer AUTO` or `Tag Prompt Fixer AUTO` + task | **AUTO** — recover current project context, prepare a read-only plan, obtain one scope-bound approval, then launch a verified native Goal/persistent route when available. |
 
-Ordinary implicit use preserves the original mode. Automatic selection is
-host-dependent. This skill is not an interceptor or cross-chat memory service.
+In Codex, select `$prompt-fixer` and append `EXECUTE:` or `AUTO:`. In Claude
+Code, use `/prompt-fixer` with the same suffixes. A plain mention still means
+FIX unless you explicitly request execution. `Fix & execute`, `vykdyk` and
+the voice transcription variant `vykdik` are supported execution wording.
+If both EXECUTE and AUTO are explicitly requested together, AUTO's plan gate
+takes precedence. Explicit outer instructions such as "only rewrite" override
+a mode alias. A quoted or discussed command does not launch anything.
+
+Examples:
+
+```text
+@Prompt Fixer Help me turn my idea for a home inventory app into a useful prompt.
+@Prompt Fixer EXECUTE: Inspect the attached CSV and produce a usable summary.
+@Prompt Fixer AUTO: Continue this existing website. Recover the current build
+and accepted decisions, plan the remaining work, and ask for approval.
+```
+
+For AUTO, review the plan (project, scope, model/runner, limits, acceptance
+checks) and say "Approve this plan and execute" or "Paleisk pagal si plana".
+It must not launch before approval. If the requested native goal/persistent
+capability is unavailable, it identifies the gap and offers a compatible
+scoped route or a goal handoff instead of claiming a launch. A specific model,
+cloud execution, API usage and background persistence depend on the host;
+a skills-only plugin does not turn them on by itself.
+
+### What you see
+
+FIX retains the original three-part comparison: your actual request (or a
+marked verbatim excerpt), an improved prompt, and a concise change summary.
+"Only the final prompt" suppresses the surrounding display. EXECUTE should
+deliver work rather than a rewritten prompt alone. AUTO should deliver a
+reviewable plan before execution and a verified result/receipt after approval.
+A question about the plugin gets a direct answer. An empty invocation asks
+for a task. Ordinary implicit use preserves the original mode. Automatic
+selection depends on the host; this is not an interceptor or universal
+cross-chat memory service.
+
+### Voice input
+
+A dictation app can transcribe the same commands as text; use an explicit
+leading phrase and keep the suffix. You can say "Tag Prompt Fixer", "Tag
+Prompt Fixer vykdyk" or "Tag Prompt Fixer AUTO". A spoken/text mention is not
+proof that a native `@` menu selected the plugin. When needed select the skill
+or plugin once in the host, then dictate. No microphone capture, voice-app
+settings or auto-submit feature is installed by this package.
+
+**Make it your own:** use the [voice and hotkeys setup guide](skills/prompt-fixer/references/voice-setup.md). It includes a copyable request that lets your AI ask which dictation app, recording shortcut and custom commands you prefer, then walk you through the supported setup and tests. No fixed hotkey or abbreviation is required.
 
 ## Quick install: Codex or Claude Code
 
@@ -64,7 +106,8 @@ $prompt-fixer build me an internal sales tool; choose the technical approach.
 ```
 
 Use `/prompt-fixer` in Claude Code. Success means a visible comparison appears
-without building the underlying app. Say "execute that prompt" to proceed.
+without building the underlying app. Say "execute that prompt" to proceed, or
+append `EXECUTE:` or `AUTO:` to select the other modes immediately.
 
 The installer refuses unmanaged or user-edited installs and changes no global
 settings. `doctor` verifies files and receipt, not discovery by a running host.
@@ -80,6 +123,12 @@ from [Releases](https://github.com/CarloSantano/prompt-fixer/releases/latest),
 attach it in Work Mode with Plugin Creator available, and ask it to create a
 **private personal plugin from the attached archive**. Select your own Prompt
 Fixer plugin and mention it with your request.
+
+After installation, select the plugin and use any of the three commands above.
+If your account does not support private plugins, attach the skill folder
+(or archive where readable) to a conversation, ask the assistant to read
+`skills/prompt-fixer/SKILL.md` and relevant references, and use the same commands.
+This is a conversation-scoped instruction workflow, not an installed plugin.
 
 This depends on your account's features. An ordinary chat does not automatically
 install a repository. The author's private plugin grants no access to another

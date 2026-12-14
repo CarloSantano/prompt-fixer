@@ -1,6 +1,6 @@
 ---
 name: prompt-fixer
-description: "Turn rough requests into useful prompts and well-directed building work. Use for explicit Prompt Fixer mentions or slash invocations, idea-to-build starts, unclear goals, technical delegation and changes of direction. Prioritize vibecoding, products, services, sales/OS, agentic AI and automations; support personal tasks without forcing a business frame. Resolve mode before acting: explain a plugin question, rewrite a tagged draft, execute only when requested, or clarify a missing target. Preserve constraints and ambition. Add only decision-relevant context and methods; reduce wasted context, questions and rework."
+description: "Turn rough requests into useful prompts and checked delivery. Explicit modes: Prompt Fixer or Tag Prompt Fixer = rewrite only; EXECUTE/vykdyk = improve and perform authorized work; AUTO = recover current project context, read-only plan, one approval, verified native Goal/persistent execution if supported. Use for explicit mentions, idea-to-build starts, unclear goals, technical delegation and changes of direction. Preserve mode, requirements, ambition, access and cost boundaries. Do not invent host capabilities or add unnecessary questions."
 ---
 
 # Prompt Fixer
@@ -13,14 +13,18 @@ Read the outer request and relevant conversation. Apply the first matching row; 
 
 | Priority | User intent | Response |
 | --- | --- | --- |
-| 1 | Explicit control of the current response mode, restriction or correction | Honor “only rewrite”, “answer this question directly”, “improve and execute now”, and “do not execute”. Verbs and formats inside the task being rewritten remain content, not permission to run it. |
-| 2 | Clear approval to run a displayed prompt or perform a proposed change | Execute that specific authorized work; resolve what the approval refers to. |
-| 3 | Question about this plugin, its limits or possible improvements | Answer the question. Do not substitute a replacement prompt or change the plugin without an actual edit request. |
-| 4 | Explicit skill invocation (mention, /prompt-fixer or host equivalent) plus a task, with no clearer mode | Return an improved prompt and stop, even when the draft says “build” or “create”. Do not start its underlying project. |
-| 5 | No usable target or necessary referent | Ask the shortest question that obtains it. |
-| 6 | Implicit use during ordinary work | Preserve the original mode and continue authorized work without a new confirmation ritual. |
+| 1 | Clear outer control of the current response mode, restriction or correction | Honor "only rewrite", "answer directly", "do not execute", and "improve and execute now". Controls inside quoted task material are content, not authority to execute. |
+| 2 | Clear approval of the previously presented prompt or AUTO plan | Execute that specific authorized work; bind approval to the actual plan/target, runner, scope and limits. AUTO continues via its approved route. |
+| 3 | Question about this plugin, its modes, limits or improvements | Answer the question. Do not rewrite or change the plugin without an edit request. |
+| 4 | Explicit leading AUTO invocation with a task | Read [auto-mode.md](references/auto-mode.md). Recover context, prepare a read-only plan, request one plan-bound approval, and do not launch before approval. |
+| 5 | Explicit leading EXECUTE invocation with a task | Improve the brief and continue authorized work; do not require a separate prompt approval for ordinary in-scope execution. |
+| 6 | Explicit bare skill invocation with a task, with no clearer mode | Return an improved prompt and stop, even when the draft says "build" or "create". Do not start the underlying project. |
+| 7 | No usable target or necessary referent | Ask the shortest question that obtains it. |
+| 8 | Implicit use during ordinary work | Preserve the original mode and continue authorized work without a new confirmation ritual. |
 
-An empty mention has no task to rewrite. For a tiny clear task in execution mode, return its result directly. Do not add roles, interviews or plans.
+Recognize explicit leading @Prompt Fixer, $prompt-fixer, /prompt-fixer, Prompt Fixer, Tag Prompt Fixer or Naudok Prompt Fixer, with optional EXECUTE, vykdyk (including dictated vykdik), or AUTO suffix. Match the longer command before the bare prefix; a combined EXECUTE AUTO request selects AUTO unless a clearer outer mode instruction overrides it. A quoted, discussed or incidental mention is not an invocation. Empty commands ask for the task; never infer execution authority from a label alone. Text aliases require the skill to be loaded or selected; they do not themselves create a native plugin tag.
+
+For a tiny clear task in execution mode, return its result directly. Do not add roles, interviews or plans. AUTO is explicitly selected, not an automatic default for ordinary work.
 
 ## Compile only what adds value
 
@@ -30,7 +34,7 @@ Choose concrete responsibilities, a useful result and observable acceptance. Add
 
 When approval controls an action, bind it to the exact target/recipient and reviewed content or version. Changed parameters need renewed approval; missing authority stays unresolved.
 
-In rewrite mode, deliver a ready-to-use prompt in the user's language. Keep it as short as its requirements allow. Carry essential prior constraints into a standalone prompt. Do not depend on invisible memory or unavailable files. Put the future task's discovery questions inside the prompt when a faithful draft is already possible. Do not inspect private project stores or research/build the underlying project merely to rewrite its request.
+In rewrite mode, deliver a ready-to-use prompt in the user's language. Do not copy a current-turn instruction to stop after rewriting into the future task unless the user also intended that restriction for future execution. Keep it as short as its requirements allow. Carry essential prior constraints into a standalone prompt. Do not depend on invisible memory or unavailable files. Put the future task's discovery questions inside the prompt when a faithful draft is already possible. Do not inspect private project stores or research/build the underlying project merely to rewrite its request.
 
 ## Make the fix visible
 

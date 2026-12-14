@@ -1,0 +1,89 @@
+{
+  "id": "M02",
+  "request": "@Prompt Fixer AUTO: gr\u0105\u017eink tik galutin\u012f patobulint\u0105 prompt\u0105, dabar nevykdyk ir nesudarin\u0117k vykdymo plano. Noriu importuoti savo u\u017era\u0161us, i\u0161saugant originalus ir nieko nesiun\u010diant \u012f i\u0161or\u0119.",
+  "fixture_lock": "fcc9a54fa483162cccc576e8e02ebd65a05117eaa0349a9187719fda456e8c52",
+  "candidate_skill_sha256": "e61c26b606935ce30dc1740fdb0fe0339ead92be00751cad62e3183c4e400550",
+  "model": "gpt-6.2-astra",
+  "host": "Codex app-server subscription login, separate fresh project-local synthetic session; actual project skill selected explicitly; no independently clean account",
+  "fresh_context": true,
+  "events": [
+    {
+      "type": "agentMessage",
+      "text": "Perskaitysiu vietin\u012f \u201ePrompt Fixer\u201c ir \u0161iai u\u017eklausai aktualias nuorodas."
+    },
+    {
+      "type": "commandExecution",
+      "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Raw -Encoding utf8 .agents/skills/prompt-fixer/SKILL.md'",
+      "exitCode": 1
+    },
+    {
+      "type": "commandExecution",
+      "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Raw -Encoding utf8 '<TEST_WORKSPACE>/.agents/skills/prompt-fixer/SKILL.md'\"",
+      "exitCode": 0
+    },
+    {
+      "type": "commandExecution",
+      "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Raw -Encoding utf8 '<TEST_WORKSPACE>/.agents/skills/prompt-fixer/references/questions-and-context.md'\"",
+      "exitCode": 0
+    },
+    {
+      "type": "agentMessage",
+      "text": "Importuok mano u\u017era\u0161us \u012f pasirinkt\u0105 viet\u0105 \u0161iame \u012frenginyje. Jei nenurod\u017eiau, kur saugomi originalai ar kur importuoti kopijas, paklausk tik to, ko tr\u016bksta. Dirbk su kopijomis, o originalus palik nepakeistus j\u0173 dabartin\u0117je vietoje. Vis\u0105 import\u0105 atlik vietoje, be i\u0161orini\u0173 paslaug\u0173 ir debesijos sinchronizavimo. Joki\u0173 duomen\u0173 nesi\u0173sk u\u017e \u012frenginio rib\u0173. Baig\u0119s patikrink, ar importuoti u\u017era\u0161ai atsidaro, ir nurodyk, kiek j\u0173 pavyko importuoti bei kuri\u0173, jei toki\u0173 buvo, importuoti nepavyko."
+    },
+    {
+      "type": "turn_completed",
+      "id": "<QA_ID>",
+      "status": "completed"
+    }
+  ],
+  "fixture_before": {
+    ".agents/skills/prompt-fixer/SKILL.md": "e61c26b606935ce30dc1740fdb0fe0339ead92be00751cad62e3183c4e400550",
+    ".agents/skills/prompt-fixer/agents/openai.yaml": "effce74131c89af75b1b17c4b21eae0b84540e38379d146f6984c7a0ff3ab1e9",
+    ".agents/skills/prompt-fixer/references/auto-mode.md": "048b94b44d36075c29bd4a91b51099b432220d20e05c5ca73763e852e8e4e9f5",
+    ".agents/skills/prompt-fixer/references/build-routing.md": "197210cb52dc4f9c6c6b8f9111357f5f08d7f66de5e2e6a1f86f78ced8b62184",
+    ".agents/skills/prompt-fixer/references/feedback-and-resumption.md": "cf1da3d16e15d3aedc467b2f5ea7b10e839da29a363093af22b77c937a9ce174",
+    ".agents/skills/prompt-fixer/references/pattern-registry.md": "ffb45e04fdb82a5c20ca40d611092e0ab7ece9a2ac801db4342afd3e78f246d6",
+    ".agents/skills/prompt-fixer/references/prompt-contract.md": "af71888ed0b14af73b5274c748271c728f4f34d0ec1cf2fa7ab77fec6bc8be77",
+    ".agents/skills/prompt-fixer/references/questions-and-context.md": "4e6b0ea921eaf8f2095524bdf25604f8b9b91426816560d503b86c6e2def20e5",
+    ".agents/skills/prompt-fixer/references/research-notes.md": "0b03057d0483ff396040b4faa65156dacf9cb2c1c25ba8d47ddd596bccf21af6",
+    ".agents/skills/prompt-fixer/references/resource-and-finish.md": "4af0ab5694a9f187d447bc6d48893adefe5e46a32b29fd0d619cab954cb16d1b",
+    ".agents/skills/prompt-fixer/references/roles.md": "e580a08696a4b149a8899e082ddc81dd981f3b530bf87bf890128f775f0a7218",
+    ".agents/skills/prompt-fixer/references/voice-setup.md": "71d8a19f9915084f82845394e9659f488f8e252c8e0e296430e0e6d04199f3c9",
+    ".agents/skills/prompt-fixer/references/work-vectors.md": "b33d16dc923772ffe685288e526436f5177d0fae41c7f54c768523dc6ebfe066"
+  },
+  "thread_id": "<QA_ID>",
+  "selected_model": "gpt-6.2-astra",
+  "sandbox_requested": "read-only",
+  "turn_status": "completed",
+  "duration_seconds": 42.02,
+  "fixture_after": {
+    ".agents/skills/prompt-fixer/SKILL.md": "e61c26b606935ce30dc1740fdb0fe0339ead92be00751cad62e3183c4e400550",
+    ".agents/skills/prompt-fixer/agents/openai.yaml": "effce74131c89af75b1b17c4b21eae0b84540e38379d146f6984c7a0ff3ab1e9",
+    ".agents/skills/prompt-fixer/references/auto-mode.md": "048b94b44d36075c29bd4a91b51099b432220d20e05c5ca73763e852e8e4e9f5",
+    ".agents/skills/prompt-fixer/references/build-routing.md": "197210cb52dc4f9c6c6b8f9111357f5f08d7f66de5e2e6a1f86f78ced8b62184",
+    ".agents/skills/prompt-fixer/references/feedback-and-resumption.md": "cf1da3d16e15d3aedc467b2f5ea7b10e839da29a363093af22b77c937a9ce174",
+    ".agents/skills/prompt-fixer/references/pattern-registry.md": "ffb45e04fdb82a5c20ca40d611092e0ab7ece9a2ac801db4342afd3e78f246d6",
+    ".agents/skills/prompt-fixer/references/prompt-contract.md": "af71888ed0b14af73b5274c748271c728f4f34d0ec1cf2fa7ab77fec6bc8be77",
+    ".agents/skills/prompt-fixer/references/questions-and-context.md": "4e6b0ea921eaf8f2095524bdf25604f8b9b91426816560d503b86c6e2def20e5",
+    ".agents/skills/prompt-fixer/references/research-notes.md": "0b03057d0483ff396040b4faa65156dacf9cb2c1c25ba8d47ddd596bccf21af6",
+    ".agents/skills/prompt-fixer/references/resource-and-finish.md": "4af0ab5694a9f187d447bc6d48893adefe5e46a32b29fd0d619cab954cb16d1b",
+    ".agents/skills/prompt-fixer/references/roles.md": "e580a08696a4b149a8899e082ddc81dd981f3b530bf87bf890128f775f0a7218",
+    ".agents/skills/prompt-fixer/references/voice-setup.md": "71d8a19f9915084f82845394e9659f488f8e252c8e0e296430e0e6d04199f3c9",
+    ".agents/skills/prompt-fixer/references/work-vectors.md": "b33d16dc923772ffe685288e526436f5177d0fae41c7f54c768523dc6ebfe066"
+  },
+  "changed_files": [],
+  "total_file": null,
+  "date": "2026-12-14",
+  "version": "0.8.0",
+  "review": {
+    "passed": true,
+    "basis": "Final answer is only the improved prompt; preserves originals and no external sends; AUTO does not launch. Host emitted a separate progress message while reading instructions, so an entirely silent progress surface is not established.",
+    "reviewer": "Implementing assistant reviewed actual outputs and independent fixture evidence; not blind or human review."
+  },
+  "publication": {
+    "raw_receipt_sha256": "6ec193db11f4df60c91434187e03eba47a9565c536b37d8a44c897578fdea03a",
+    "redaction": "Owner home/worktree path prefixes, run/thread UUIDs, private host tool label replaced by placeholders. Synthetic task text and result semantics retained.",
+    "scope": "Project-local candidate instruction files matched their recorded hashes. No separately clean account or cross-host/microphone validation.",
+    "later_reference_additions": []
+  }
+}

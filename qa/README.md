@@ -3,8 +3,33 @@
 This is a public source distribution. Owner-machine paths in two historical
 records were redacted; original hashes and the public-file mapping are described
 in [public distribution notes](../docs/PUBLIC_DISTRIBUTION.md). The evaluated
-skill instructions and current V01-V03 responses are unchanged. Public metadata
-changes are not new model-run or performance evidence.
+0.7.0 instruction provenance and V01-V03 responses are retained as history.
+The 0.8.0 runtime has changed; its targeted checks are recorded separately.
+Public metadata changes alone are not new model-run or performance evidence.
+
+## 0.8.0 three-mode and voice onboarding checks
+
+[Current release evidence](release-evidence.json) binds the shipped runtime to
+eight scoped fresh-context observations (M01-M03, M04b, M05-M08). The actual
+project-local instruction files used in each run are identified by hashes.
+In M05, native Codex Plan mode stopped before approval; after one synthetic
+approval, the agent itself started and completed a native Goal within the
+recorded token budget. The project fixture was unchanged. M08 reads the
+added voice guide and asks for the user's own OS, app, shortcuts and aliases.
+The earlier tests predate only the extra voice guide, not a change to the
+core or AUTO reference. The same account/host and one model were used;
+global account isolation and other hosts were not independently tested.
+
+[Nonpassing attempts](evidence/v0.8/nonpassing-attempts.json) retain initial
+timeouts and two M04 file-write attempts: one blocked, one without an
+independent artifact readback. M04b is a different, narrower read-only
+EXECUTE case. Do not treat it as a pass for M04 or claim verified file-write
+delivery from these tests. M02's final prompt-only output passed, but the
+host showed a separate progress message. Actual microphone transcription,
+native @ selection, another account, API persistent reasoning, long-running
+work, and token/cost improvements were not tested. No paid API was launched.
+[Offline results](evidence/v0.8/offline-checks.json) include actual disposable
+Codex/Claude installer upgrade, receipt, backup and removal checks.
 
 ## Current release versus historical evidence
 

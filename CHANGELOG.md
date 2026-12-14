@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.8.0 - 2026-12-14
+
+- One portable package, three explicit modes: FIX, EXECUTE/vykdyk, AUTO.
+- AUTO recovers existing-project context and gates a bounded native execution
+  plan on one explicit approval; no fabricated model, goal or cloud capability.
+- Add voice-friendly aliases, longest-command precedence, and outer mode
+  override; preserve original rewrite display and ordinary direct answers.
+- Refresh introductory documentation, installation/use examples, and a voice/hotkey setup guide with user-selected aliases.
+- Preserve 0.7 source evidence as history; new targeted mode checks are separate.
+
 ## 0.7.0 — 2026-11-21
 
 - First public GitHub distribution: public contact metadata, disclosed machine-

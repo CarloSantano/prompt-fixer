@@ -9,12 +9,12 @@
     ],
     "developerName": "Carlo Santo v3.0",
     "displayName": "Prompt Fixer",
-    "longDescription": "Prompt Fixer padeda laisvai parašytą mintį paversti tikslingu promptu arba vykdomu darbu. Pirmiausia atskiria klausimą, prompto perrašymą ir vykdymą. Išsaugo kontekstą, reikalavimus ir ambiciją, parenka naudingą atsakomybę bei metodus. Vibecoderiams padeda rinktis tinkamą techninį kelią, pristatyti naudojamą rezultatą ir sustoti pasiekus sutartą kokybę. Taupo kontekstą ir dėmesį vengdamas kartojimosi; faktinės tokenų ar pajamų naudos nežada be matavimo. Pritaikomas verslo ir asmeninėms užduotims. Aiškus @Prompt Fixer su padrika užduotimi pateikia pagerintą promptą; vykdo paprašius. Automatinis parinkimas priklauso nuo aplinkos.",
+    "longDescription": "Prompt Fixer turns rough ideas into clear prompts and verified work. Three modes: FIX rewrites and stops; EXECUTE (vykdyk) improves and performs authorized tasks; AUTO recovers project context, plans, obtains one approval and uses a verified native Goal or persistent route when supported. No new server or API key. Model, tools, costs and execution depend on your host.",
     "shortDescription": "Nuo minties iki aiškaus darbo"
   },
   "name": "prompt-fixer",
-  "version": "0.7.0",
-  "description": "Resolve intent, compile context-aware prompts and direct builders toward checked delivery with less wasted context, questioning and rework.",
+  "version": "0.8.0",
+  "description": "Turn rough ideas into clear prompts, checked execution, or approved autonomous workflows with your existing AI assistant.",
   "author": {
     "name": "Carlo Santo v3.0"
   },
